@@ -1,2 +1,2 @@
 # hello-world
-I am Berika, 25 six years old 
+I am Berika, 25 years old 
